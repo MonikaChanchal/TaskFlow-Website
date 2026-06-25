@@ -1,0 +1,318 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f3f0ff, #ffffff);
+}
+
+/* NAVBAR */
+nav {
+    background: #222;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: white;
+    color: #0077ff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: #0077ff;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    margin: 20px 0;
+}
+
+.hero-img {
+    width: 200px;
+    margin-bottom: 20px;
+}
+
+/* FEATURES */
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px;
+}
+
+/* CARD */
+.card {
+    width: 250px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* BENEFITS */
+.benefits {
+    text-align: center;
+    padding: 50px;
+}
+
+.benefits ul {
+    list-style: none;
+}
+
+.benefits li {
+    margin: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* TEAM */
+.team {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+/* ABOUT */
+.about-hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #6a4c93, #8e6bc9);
+    color: white;
+}
+
+.about-section {
+    text-align: center;
+    padding: 60px 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.about-section h2 {
+    color: #6a4c93;
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    color: #444;
+    line-height: 1.7;
+}
+
+/* TEAM CARD IMAGE */
+.team .card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+/* CONTACT */
+.contact {
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.contact-box {
+    background: white;
+    padding: 35px;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(106, 76, 147, 0.2);
+    border-top: 5px solid #6a4c93;
+}
+
+.contact-box h2 {
+    color: #6a4c93;
+    text-align: center;
+}
+
+.contact-box input,
+.contact-box select,
+.contact-box textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.contact-box input:focus,
+.contact-box select:focus,
+.contact-box textarea:focus {
+    border-color: #6a4c93;
+    box-shadow: 0 0 8px rgba(106, 76, 147, 0.3);
+}
+
+.contact-box input[type="submit"] {
+    background: #6a4c93;
+    color: white;
+}
+
+.contact-box input[type="submit"]:hover {
+    background: #563a7a;
+}
+
+.contact-box input[type="reset"] {
+    background: #e0d7f5;
+    color: #333;
+}
+
+.contact-box input[type="reset"]:hover {
+    background: #d2c3f0;
+}
+
+/* FORM OPTIONS */
+.form-group {
+    margin-top: 15px;
+}
+
+.options {
+    display: flex;
+    gap: 15px;
+    margin-top: 8px;
+    flex-wrap: wrap;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: #f5f2ff;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.options label:hover {
+    background: #e6dcff;
+}
+
+/* IMAGES */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        padding-top: 10px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .features {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .team {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+.product-hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #0077ff, #6a4c93);
+    color: white;
+}
+
+.product-hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+.pricing {
+    text-align: center;
+    padding: 40px 20px;
+}
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px;
+    gap: 40px;
+}
+
+/* Left text */
+.hero-content {
+    flex: 1;
+}
+
+/* Right image */
+.hero-img {
+    width: 50%;
+    max-width: 500px;
+    border-radius: 10px;
+}
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-img {
+        width: 100%;
+    }
+}

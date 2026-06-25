@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - TaskFlow</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <h2>TaskFlow</h2>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="contact">
+
+    <div class="contact-box">
+
+        <h2>Get in Touch</h2>
+        <p>We’d love to hear from you!</p>
+
+        <form>
+
+            <label>Full Name</label>
+            <input type="text" required>
+
+            <label>Email</label>
+            <input type="email" required>
+
+            <label>Phone</label>
+            <input type="tel" pattern="[0-9]{10}" required>
+
+            <label>Date</label>
+            <input type="date" required>
+
+            <label>Select Plan</label>
+            <select required>
+                <option>Basic</option>
+                <option>Pro</option>
+                <option>Enterprise</option>
+            </select>
+
+          <div class="form-group">
+    <label>Gender</label>
+
+    <div class="options">
+        <label>
+            <input type="radio" name="gender" value="male">
+            Male
+        </label>
+
+        <label>
+            <input type="radio" name="gender" value="female">
+            Female
+        </label>
+    </div>
+</div>
+
+<div class="form-group">
+    <label>Preferences</label>
+
+    <div class="options">
+        <label>
+            <input type="checkbox">
+            Updates
+        </label>
+
+        <label>
+            <input type="checkbox">
+            Newsletter
+        </label>
+    </div>
+</div>
+            <br><br>
+
+            <label>Message</label>
+            <textarea rows="5"></textarea>
+
+            <br><br>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+
+        </form>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>Email: support@taskflow.com</p>
+    <p>Facebook | Instagram | LinkedIn</p>
+</footer>
+
+</body>
+</html>
